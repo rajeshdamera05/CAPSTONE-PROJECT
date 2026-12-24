@@ -1,0 +1,6 @@
+{
+  "name": "ArecaGrade",
+  "description": "AI-Powered Arecanut Quality Detection and Grading System with MobileNetV2 Transfer Learning, OpenCV Image Preprocessing, and Dataset Quality Auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
